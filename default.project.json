@@ -1,0 +1,11 @@
+{
+  "name": "Atraco al Gallinero",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "AtracoGallinero": {
+        "$path": "src/server"
+      }
+    }
+  }
+}
