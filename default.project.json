@@ -1,10 +1,24 @@
 {
-  "name": "Atraco al Gallinero",
+  "name": "Asalto de Vil",
+  "servePlaceIds": [122120933161991],
+  "emitLegacyScripts": true,
   "tree": {
     "$className": "DataModel",
     "ServerScriptService": {
-      "AtracoGallinero": {
-        "$path": "src/server"
+      "Partida": {
+        "$path": "src/match"
+      }
+    },
+    "ReplicatedStorage": {
+      "Partida": {
+        "$path": "src/shared",
+        "$ignoreUnknownInstances": true
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/client",
+        "$ignoreUnknownInstances": true
       }
     }
   }
